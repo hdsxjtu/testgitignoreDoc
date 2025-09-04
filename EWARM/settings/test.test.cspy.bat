@@ -25,7 +25,7 @@ if not "%~1" == "" goto debugFile
 
 @echo on 
 
-"C:\Program Files\IAR Systems\Embedded Workbench 9.2\common\bin\cspybat" -f "C:\Users\Administrator\Desktop\temp1\learnGit\learn6\New folder\testgitignoreDoc\EWARM\settings\test.test.general.xcl" --backend -f "C:\Users\Administrator\Desktop\temp1\learnGit\learn6\New folder\testgitignoreDoc\EWARM\settings\test.test.driver.xcl" 
+"C:\Program Files\IAR Systems\Embedded Workbench 9.2\common\bin\cspybat" -f "C:\Users\Administrator\Desktop\temp1\learnGit\learn6\testgitignoreDoc\EWARM\settings\test.test.general.xcl" --backend -f "C:\Users\Administrator\Desktop\temp1\learnGit\learn6\testgitignoreDoc\EWARM\settings\test.test.driver.xcl" 
 
 @echo off 
 goto end 
@@ -34,7 +34,7 @@ goto end
 
 @echo on 
 
-"C:\Program Files\IAR Systems\Embedded Workbench 9.2\common\bin\cspybat" -f "C:\Users\Administrator\Desktop\temp1\learnGit\learn6\New folder\testgitignoreDoc\EWARM\settings\test.test.general.xcl" "--debug_file=%~1" --backend -f "C:\Users\Administrator\Desktop\temp1\learnGit\learn6\New folder\testgitignoreDoc\EWARM\settings\test.test.driver.xcl" 
+"C:\Program Files\IAR Systems\Embedded Workbench 9.2\common\bin\cspybat" -f "C:\Users\Administrator\Desktop\temp1\learnGit\learn6\testgitignoreDoc\EWARM\settings\test.test.general.xcl" "--debug_file=%~1" --backend -f "C:\Users\Administrator\Desktop\temp1\learnGit\learn6\testgitignoreDoc\EWARM\settings\test.test.driver.xcl" 
 
 @echo off 
 :end

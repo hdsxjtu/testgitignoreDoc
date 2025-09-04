@@ -3,15 +3,21 @@
     <Tool>
         <Name>linker</Name>
         <Parent>
-            <Path>C:\Users\Administrator\Desktop\temp1\learnGit\learn6\New folder\testgitignoreDoc\EWARM\test\Exe\test.out</Path>
+            <Path>C:\Users\Administrator\Desktop\temp1\learnGit\learn6\testgitignoreDoc\EWARM\test\Exe\test.out</Path>
             <Output>
-                <Path>C:\Users\Administrator\Desktop\temp1\learnGit\learn6\New folder\testgitignoreDoc\EWARM\test\List\test.map</Path>
+                <Path>C:\Users\Administrator\Desktop\temp1\learnGit\learn6\testgitignoreDoc\EWARM\test\List\test.map</Path>
             </Output>
         </Parent>
         <Parent>
             <Path>C:\Users\Administrator\Desktop\temp1\learnGit\learn6\test\EWARM\test\Exe\test.out</Path>
             <Output>
                 <Path>C:\Users\Administrator\Desktop\temp1\learnGit\learn6\test\EWARM\test\List\test.map</Path>
+            </Output>
+        </Parent>
+        <Parent>
+            <Path>C:\Users\Administrator\Desktop\temp1\learnGit\learn6\New folder\testgitignoreDoc\EWARM\test\Exe\test.out</Path>
+            <Output>
+                <Path>C:\Users\Administrator\Desktop\temp1\learnGit\learn6\New folder\testgitignoreDoc\EWARM\test\List\test.map</Path>
             </Output>
         </Parent>
     </Tool>

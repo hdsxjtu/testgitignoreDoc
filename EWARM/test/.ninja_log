@@ -65,3 +65,23 @@
 15816	21200	7787021709771006	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_rcc_ex.o	2eadb8e3ea95141
 21218	22441	7787021722198149	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Exe/test.out	6b2c2333f88ec253
 22455	22544	7787021723679000	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Exe/test.hex	20d23ca68743ad22
+3	6128	7787028537483111	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Obj/Core_13247989168731456611.dir/stm32f1xx_hal_msp.o	e807e34530a02a08
+116	7468	7787028557302329	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_cortex.o	c52a5f62445d7814
+239	7607	7787028557173259	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Obj/Core_13247989168731456611.dir/stm32f1xx_it.o	a507c7ecc5d1a2d7
+6136	8667	7787028570100141	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Obj/CMSIS_6603591812247902717.dir/system_stm32f1xx.o	4177f8667603545f
+7488	12434	7787028605584233	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Obj/Core_13247989168731456611.dir/main.o	b37bec95b822156c
+370	13003	7787028587974340	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal.o	e81bb76fa9e20654
+7622	14569	7787028627562224	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_gpio.o	c7253b0833f4418c
+8685	16220	7787028638650718	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_dma.o	535a90de7591269
+12443	18559	7787028655799274	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_flash.o	ff6bbff67a8b5c0f
+13032	19736	7787028680622387	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_flash_ex.o	a7923cd4185a2a67
+14578	20244	7787028684046565	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_exti.o	ea8e8924e2dd4590
+16229	20792	7787028688195363	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_gpio_ex.o	66aaed4c9ea711e8
+18569	21873	7787028701450702	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_tim.o	e8aa81fc633ad286
+21880	23093	7787028714879114	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Obj/EWARM_18443280873093131863.dir/startup_stm32f103xb.o	90d8e764ae115a21
+20253	24358	7787028720997060	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_pwr.o	826b648a9bb25814
+19747	25468	7787028736489523	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_rcc.o	f47b9bd7968313d6
+20803	25668	7787028740298442	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_rcc_ex.o	2d44bee342c45998
+23106	26310	7787028746498129	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_tim_ex.o	7d9dcf0869bec392
+26322	28931	7787028769917334	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Exe/test.out	82cc56674cfb6821
+28946	29602	7787028780170582	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Exe/test.hex	1693983f5a286ca2

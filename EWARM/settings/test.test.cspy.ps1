@@ -23,9 +23,9 @@
 
 if ($debugfile -eq "")
 {
-& "C:\Program Files\IAR Systems\Embedded Workbench 9.2\common\bin\cspybat" -f "C:\Users\Administrator\Desktop\temp1\learnGit\learn6\New folder\testgitignoreDoc\EWARM\settings\test.test.general.xcl" --backend -f "C:\Users\Administrator\Desktop\temp1\learnGit\learn6\New folder\testgitignoreDoc\EWARM\settings\test.test.driver.xcl" 
+& "C:\Program Files\IAR Systems\Embedded Workbench 9.2\common\bin\cspybat" -f "C:\Users\Administrator\Desktop\temp1\learnGit\learn6\testgitignoreDoc\EWARM\settings\test.test.general.xcl" --backend -f "C:\Users\Administrator\Desktop\temp1\learnGit\learn6\testgitignoreDoc\EWARM\settings\test.test.driver.xcl" 
 }
 else
 {
-& "C:\Program Files\IAR Systems\Embedded Workbench 9.2\common\bin\cspybat" -f "C:\Users\Administrator\Desktop\temp1\learnGit\learn6\New folder\testgitignoreDoc\EWARM\settings\test.test.general.xcl" --debug_file=$debugfile --backend -f "C:\Users\Administrator\Desktop\temp1\learnGit\learn6\New folder\testgitignoreDoc\EWARM\settings\test.test.driver.xcl" 
+& "C:\Program Files\IAR Systems\Embedded Workbench 9.2\common\bin\cspybat" -f "C:\Users\Administrator\Desktop\temp1\learnGit\learn6\testgitignoreDoc\EWARM\settings\test.test.general.xcl" --debug_file=$debugfile --backend -f "C:\Users\Administrator\Desktop\temp1\learnGit\learn6\testgitignoreDoc\EWARM\settings\test.test.driver.xcl" 
 }
