@@ -104,3 +104,23 @@
 5843	7469	7787030871091983	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_tim_ex.o	1179d7a90a59a140
 7481	8078	7787030877256644	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Exe/test.out	82cc56674cfb6821
 8088	8177	7787030878601077	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/testgitignoreDoc/EWARM/test/Exe/test.hex	1693983f5a286ca2
+5	1492	7787032615786606	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/CMSIS_6603591812247902717.dir/system_stm32f1xx.o	9cf7e661aef828fa
+143	1868	7787032620249493	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/Core_13247989168731456611.dir/stm32f1xx_it.o	3b47fdbb0f17b1d7
+242	2066	7787032621632338	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal.o	f039b6d721854201
+72	2268	7787032622894300	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_dma.o	3e4b33c2d171b72a
+1497	2988	7787032631264541	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_cortex.o	6c701df3fc0f33ec
+1878	3574	7787032637394845	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/Core_13247989168731456611.dir/stm32f1xx_hal_msp.o	a81c122ecd4cdd2c
+2277	3972	7787032641232295	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_tim_ex.o	bf97515c9a93a6aa
+2075	4144	7787032641677388	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/Core_13247989168731456611.dir/main.o	4ac922d6fab7c19b
+2998	4818	7787032649245942	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_gpio.o	a81ce0544c3c77a3
+3583	5159	7787032653202788	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_exti.o	75f7cc67fe0d5358
+4154	5808	7787032659866011	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_flash.o	1ef8e7e2039bf93
+3982	5985	7787032660565582	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_flash_ex.o	b3c9acab4954da82
+4828	6402	7787032665666010	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_gpio_ex.o	143431296a07a734
+5169	7314	7787032674805880	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_rcc.o	8d711d2f111693a8
+5998	7555	7787032676631068	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_pwr.o	d3af2f3fbb8f7d95
+5819	7595	7787032675952455	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_rcc_ex.o	2c690f0b6c6d1a6
+7324	7711	7787032679120389	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/EWARM_18443280873093131863.dir/startup_stm32f103xb.o	5017feb0d806405
+6417	7855	7787032680153435	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_tim.o	1e5d26385f64d337
+7862	8801	7787032689529035	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Exe/test.out	6b2c2333f88ec253
+8813	8940	7787032691531815	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Exe/test.hex	20d23ca68743ad22
