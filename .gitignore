@@ -1,0 +1,21 @@
+# 忽略 IAR 编译生成的输出文件
+*.o
+*.a
+*.out
+*.map
+*.bin
+*.hex
+*.lst
+*.srec
+*.dep
+*.d
+*.su
+*.obj
+Debug/
+Release/
+Obj/
+Bin/
+BrowseInfo/
+
+# 忽略 STM32CubeMX 临时文件
+*.ioc.bak

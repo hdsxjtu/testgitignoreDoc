@@ -1,0 +1,67 @@
+# ninja log v5
+5	2556	7786986257097120	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/CMSIS_6603591812247902717.dir/system_stm32f1xx.o	1691ee19923d495
+261	2791	7786986259767160	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/Core_13247989168731456611.dir/stm32f1xx_it.o	7548e40a8f56486b
+141	3009	7786986260885288	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_cortex.o	b7bdd4cf192cae16
+427	4005	7786986271514310	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal.o	ea8c63672614b3aa
+2564	4769	7786986279738579	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/Core_13247989168731456611.dir/main.o	ee996b9c7b2a24d4
+2805	5265	7786986284622178	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/Core_13247989168731456611.dir/stm32f1xx_hal_msp.o	420e8a3c6a4656a
+4017	6571	7786986296229473	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_tim_ex.o	bf220bd7c0994bdf
+3032	7754	7786986309375857	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_dma.o	fb0db5369cd1e96f
+4777	8245	7786986314325073	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_flash.o	b3f4139518ae1101
+5271	8777	7786986319651460	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_flash_ex.o	bd49a1e57aadd7d2
+7762	10054	7786986331999631	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_exti.o	2a0d830914561954
+6579	10499	7786986336800673	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_gpio.o	9c9be57d6dd41380
+8254	10681	7786986338598435	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_rcc_ex.o	c9fd4f5ef066ee52
+8788	10862	7786986339517262	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_tim.o	b190a579dc1c9c7c
+10509	12863	7786986359684729	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_gpio_ex.o	ca4b93ec5ec94d13
+10085	13101	7786986362595405	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_pwr.o	dd0249945a870c76
+10690	14683	7786986378467460	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_rcc.o	6723731685ef80f5
+10870	15724	7786986389689996	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/EWARM_18443280873093131863.dir/startup_stm32f103xb.o	dfece433041a371d
+15734	23285	7786986465232701	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Exe/test.out	b411f7ff7cbdec2f
+23290	24437	7786986476998478	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Exe/test.hex	876ee310edfc2f79
+18	1468	7786987391066099	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal.o	ea8c63672614b3aa
+133	1650	7786987391466357	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/Core_13247989168731456611.dir/stm32f1xx_it.o	7548e40a8f56486b
+249	1789	7786987391595988	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/CMSIS_6603591812247902717.dir/system_stm32f1xx.o	1691ee19923d495
+372	2020	7786987396435581	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_cortex.o	b7bdd4cf192cae16
+1473	3158	7786987407459709	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/Core_13247989168731456611.dir/main.o	ee996b9c7b2a24d4
+1658	3369	7786987409208305	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/Core_13247989168731456611.dir/stm32f1xx_hal_msp.o	420e8a3c6a4656a
+3166	6206	7786987437809997	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_tim_ex.o	bf220bd7c0994bdf
+1800	6490	7786987440978018	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_dma.o	fb0db5369cd1e96f
+2030	6685	7786987440534343	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_flash_ex.o	bd49a1e57aadd7d2
+3378	7148	7786987446900499	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_flash.o	b3f4139518ae1101
+6500	9026	7786987466414651	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_exti.o	2a0d830914561954
+7158	9428	7786987470568473	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_pwr.o	dd0249945a870c76
+6214	9743	7786987472777000	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_gpio.o	9c9be57d6dd41380
+6695	9980	7786987476096130	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_rcc.o	6723731685ef80f5
+9987	10161	7786987478240110	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/EWARM_18443280873093131863.dir/startup_stm32f103xb.o	dfece433041a371d
+9437	10905	7786987485422839	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_tim.o	b190a579dc1c9c7c
+9033	10925	7786987485542490	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_rcc_ex.o	c9fd4f5ef066ee52
+9751	11025	7786987486481573	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_gpio_ex.o	ca4b93ec5ec94d13
+11034	12925	7786987504569613	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Exe/test.out	b411f7ff7cbdec2f
+12932	13178	7786987507244032	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Exe/test.hex	876ee310edfc2f79
+10	5289	7786994249112262	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/Core_13247989168731456611.dir/main.o	ee996b9c7b2a24d4
+5309	8560	7786994286770463	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Exe/test.out	b411f7ff7cbdec2f
+8574	8769	7786994289788522	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Exe/test.hex	876ee310edfc2f79
+12	2228	7787011151550314	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Obj/Core_13247989168731456611.dir/main.o	ee996b9c7b2a24d4
+2233	2719	7787011156759521	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Exe/test.out	b411f7ff7cbdec2f
+2725	2770	7787011157482507	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/test/EWARM/test/Exe/test.hex	876ee310edfc2f79
+3	3934	7787021535998253	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/CMSIS_6603591812247902717.dir/system_stm32f1xx.o	cef899a2a8e2b074
+199	4551	7787021543330889	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/Core_13247989168731456611.dir/stm32f1xx_it.o	e27c32657cb29daa
+63	4796	7787021543271004	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal.o	410033767c2b76d
+131	5681	7787021554367473	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_dma.o	1151522d7bcc32a
+3942	6506	7787021562861743	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_cortex.o	7570ad1f7c3f6cef
+4805	6673	7787021563646770	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/Core_13247989168731456611.dir/stm32f1xx_hal_msp.o	fe3b3a80ca52c8a2
+4569	7024	7787021564484842	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/Core_13247989168731456611.dir/main.o	9279ce8ec9114cd2
+5691	11014	7787021607326404	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_flash.o	c7e3a1567c1e8d34
+6684	12047	7787021618383238	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_tim_ex.o	1c5f5762f3c8125d
+7047	12588	7787021623546831	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_exti.o	7f6fcc21cbef6ac6
+6516	12991	7787021626888552	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_flash_ex.o	ff3c7b9c52b56a60
+11030	14884	7787021646605748	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_gpio.o	3466e11c11887cf3
+13006	15731	7787021648432392	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_gpio_ex.o	69f71f4aef051bbf
+12604	17217	7787021647740612	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_pwr.o	ed41c81f2ae2f991
+12081	17949	7787021667261635	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_rcc.o	f21d9deb15f024ee
+17230	18065	7787021678894432	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/EWARM_18443280873093131863.dir/startup_stm32f103xb.o	5017feb0d806405
+14897	20533	7787021701974206	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_tim.o	aba76470bcf5073f
+15816	21200	7787021709771006	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Obj/STM32F1xx_HAL_Driver_9701002599162248031.dir/stm32f1xx_hal_rcc_ex.o	2eadb8e3ea95141
+21218	22441	7787021722198149	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Exe/test.out	6b2c2333f88ec253
+22455	22544	7787021723679000	C:/Users/Administrator/Desktop/temp1/learnGit/learn6/New folder/testgitignoreDoc/EWARM/test/Exe/test.hex	20d23ca68743ad22
